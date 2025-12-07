@@ -129,7 +129,6 @@ export default function Home() {
                 <input
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
-                  onKeyDown={(e) => e.key === "Enter" && addTask()}
                   placeholder="例: 仕様書をまとめる"
                   className="flex-1 rounded-xl border border-white/50 bg-white/70 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-pink-300/70 focus:outline-none focus:ring-2 focus:ring-pink-200/60"
                 />
